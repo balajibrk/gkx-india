@@ -197,7 +197,6 @@ This project reproduces the following paper:
 - Gu, Kelly, and Xiu (2020) for the original methodology
 - Upstox for Indian market data API access
 - FRED (Federal Reserve Bank of St. Louis) for macro data
-- IIT Kanpur hackathon organisers
 
 ---
 
