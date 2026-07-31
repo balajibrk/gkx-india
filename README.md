@@ -1,7 +1,6 @@
 # Empirical Asset Pricing via Machine Learning — India Edition
 
 **Reproducing Gu, Kelly, Xiu (2020) on Nifty 50 data (2015–2024)**  
-IIT Kanpur Hackathon · Finance / DoMS Track
 
 ---
 
