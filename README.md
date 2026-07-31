@@ -202,4 +202,4 @@ This project reproduces the following paper:
 
 ---
 
-*Built for the IIT Kanpur Hackathon — Finance / DoMS Track, 2026*
+*Built for the E-masters MBA979 Project module — FTM / DoMS Track, 2026*
